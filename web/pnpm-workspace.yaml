@@ -1,3 +1,7 @@
 ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
+overrides:
+  'semver@>=6.0.0 <6.3.2': '^6.3.2'
+  'baseline-browser-mapping@<2.11.0': '^2.11.0'
+  'browserslist@<4.28.7': '^4.28.7'
